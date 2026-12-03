@@ -1,0 +1,67 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-primary: #0B0F19;
+  --bg-elevated: #101622;
+  --surface-glass: #151B26;
+  --surface-glass-bright: #1C2433;
+  --border-glass: rgba(255, 255, 255, 0.10);
+  --border-glass-strong: rgba(255, 255, 255, 0.20);
+  --neon-green: #00FFAA;
+  --neon-green-dim: rgba(0, 255, 170, 0.14);
+  --neon-green-border: rgba(0, 255, 170, 0.40);
+  --on-neon-green: #051B11;
+  --text-primary: #F3F6FC;
+  --text-secondary: #9AA5B8;
+  --text-muted: #647085;
+  --danger-red: #FF4D6D;
+  --danger-red-bg: rgba(255, 77, 109, 0.15);
+  --warning-amber: #FFB020;
+  --warning-amber-bg: rgba(255, 176, 32, 0.15);
+  --info-blue: #38BDF8;
+  --info-blue-bg: rgba(56, 189, 248, 0.14);
+  --purple-accent: #A78BFA;
+}
+
+@layer base {
+  html, body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek dark scrollbar matching KasirPro POS */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0F19;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 255, 170, 0.35);
+}
+
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+}

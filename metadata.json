@@ -1,0 +1,6 @@
+{
+  "name": "KasirPro POS",
+  "description": "Versi Web Admin KasirPro POS dengan integrasi Cloud Firestore, manajemen multi-cabang, PKM & Auto-PO, SOD/EOD, Hub DC, stok, supplier, dan laporan keuangan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
